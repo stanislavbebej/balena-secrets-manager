@@ -1,7 +1,7 @@
 FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 
 ARG SUMMON_SECRETS_MANAGER_VERSION=1.0.0
-ARG SUMMON_VERSION=0.14.0
+ARG SUMMON_VERSION=0.14.1
 
 # Install CyberArk Summon
 RUN wget -qO - https://github.com/cyberark/summon/releases/download/v${SUMMON_VERSION}/summon-linux-arm64.tar.gz | tar -zxf - -C /usr/local/bin summon
