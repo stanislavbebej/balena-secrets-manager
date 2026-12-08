@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/stanislavbebej/balena-secrets-manager/compare/v1.0.2...v1.0.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump alpine from 3.24.4 to 3.25.0 in the docker-deps group ([0e3bfad](https://github.com/stanislavbebej/balena-secrets-manager/commit/0e3bfad77ed19a8201dd3dff219df4d0d2cbd5fa))
+
 ## [1.0.2](https://github.com/stanislavbebej/balena-secrets-manager/compare/v1.0.1...v1.0.2) (2026-11-18)
 
 
